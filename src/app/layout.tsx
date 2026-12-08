@@ -7,7 +7,8 @@ import { RouteScrollReset } from "@/components/route-scroll-reset";
 
 export const metadata: Metadata = {
   title: "PYDP | Pakistan Youth Diplomacy & Policy Pathways",
-  description: "Pakistan Youth Diplomacy & Policy Pathways.",
+  description:
+    "A learning and policy-development platform that helps students discover opportunities, build research and writing skills, and develop policy briefs.",
 };
 
 export default function RootLayout({
