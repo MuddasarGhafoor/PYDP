@@ -13,6 +13,7 @@ A learning and policy-development platform that helps students discover opportun
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-168C83)](LICENSE)
 
 **Discover → Learn → Develop → Submit → Review → Revise → Portfolio**
 
@@ -221,7 +222,7 @@ Internal feedback represents learning guidance, not external acceptance, funding
 
 ## License
 
-This repository doesn't include a license yet, so all rights are reserved by default.
+Released under the [MIT License](LICENSE). © 2026 Muddasar Ali Ghafoor.
 
 ---
 
